@@ -1,0 +1,70 @@
+file,column,type,allowed_values,description
+engines.csv,engine_id,string,ENG-001 .. ENG-NNN,Unique identifier for an AI search engine or answer surface
+engines.csv,engine_name,string,free text,Official product name of the AI search surface
+engines.csv,vendor,string,free text,Operating company or organization
+engines.csv,engine_category,string,conversational_ai | serp_ai_surface | ai_search_engine | os_assistant,Product form factor
+engines.csv,search_index_basis,string,free text,Underlying web index and retrieval partners powering citations
+engines.csv,search_bot_token,string,robots.txt token or unclear,Primary search indexing crawler token
+engines.csv,user_fetcher_token,string,robots.txt token or unclear,Live user-triggered page fetcher token
+engines.csv,training_opt_out_token,string,robots.txt token | none_separate | meta controls,Token or directive used to opt out of foundation model training
+engines.csv,inline_citations,string,Y | N | unclear,Whether answers display inline source citations
+engines.csv,clickable_source_links,string,Y | N | unclear,Whether users can click directly through to cited brand URLs
+engines.csv,utm_or_referer_tracking,string,free text,How referral traffic appears in web analytics
+engines.csv,ads_or_sponsored_units,string,Y | N | unclear,Whether paid ads or sponsored units appear alongside organic citations
+engines.csv,local_business_feed,string,free text,Primary local business data source(s) feeding geo queries
+engines.csv,ecommerce_product_feed,string,free text,Merchant or product feed mechanism for shopping discovery
+engines.csv,llms_txt_official_support,string,Y | N | unclear,Whether the vendor officially supports /llms.txt for search/citations
+engines.csv,robots_txt_respected,string,Y | N | unclear,Whether official documentation confirms robots.txt compliance
+engines.csv,primary_source_name,string,free text,Title of vendor documentation referenced
+engines.csv,primary_source_url,string (URL),https URL,Direct URL to vendor documentation
+engines.csv,last_checked,date (YYYY-MM-DD),ISO 8601 date,Date row was last checked
+engines.csv,verification_status,string,verified | unverified,verified = confirmed from official vendor doc; unverified = secondary registry
+engines.csv,notes,string,free text,"Nuances on grounding, opt-out separation, or index dependencies"
+crawlers.csv,crawler_id,string,BOT-001 .. BOT-NNN,Unique identifier for one crawler or robots.txt control token
+crawlers.csv,user_agent_token,string,exact token,Exact User-agent string used in robots.txt
+crawlers.csv,vendor,string,free text,Organization operating the crawler or token
+crawlers.csv,crawler_role,string,search_indexing | user_triggered_fetcher | model_training | training_control_token | hybrid_search_and_ai,Functional classification of the bot/token
+crawlers.csv,blocks_ai_citations_if_disallowed,string,Y | N | partial | unclear,Whether disallowing this token in robots.txt harms live AI search brand citations
+crawlers.csv,controls_model_training,string,Y | N | unclear,Whether this token governs foundation model training ingestion
+crawlers.csv,executes_javascript,string,Y | N | partial | unclear,Whether the crawler renders client-side JavaScript like a modern browser
+crawlers.csv,published_ip_json_url,string (URL) or blank,https URL or blank,"Official published JSON IP range endpoint for WAF allowlisting, if available"
+crawlers.csv,robots_txt_honored,string,Y | N | unclear,Whether vendor documents robots.txt adherence
+crawlers.csv,recommended_geo_action,string,allow_for_visibility | allow_for_live_fetch | policy_choice_safe_to_block | evaluate_case_by_case,Practical AEO/GEO recommendation for brands maximizing AI search visibility
+crawlers.csv,summary,string,max 300 characters,Plain-language explanation of what the bot does
+crawlers.csv,source_name,string,free text,Name of official or registry source
+crawlers.csv,source_url,string (URL),https URL,Direct HTTPS link to documentation
+crawlers.csv,last_checked,date (YYYY-MM-DD),ISO 8601 date,Date checked
+crawlers.csv,verification_status,string,verified | unverified,Verification status against primary vendor doc
+crawlers.csv,notes,string,free text,"Edge cases, propagation delays, or WAF notes"
+studies.csv,study_id,string,STD-001 .. STD-NNN,Unique identifier for an empirical benchmark study or official specification
+studies.csv,study_title,string,free text,"Published title of the paper, benchmark study, or specification"
+studies.csv,publisher,string,free text,"University, research center, SEO platform, or standards body"
+studies.csv,publication_year,string,YYYY,Year published or major revision year
+studies.csv,study_type,string,academic_paper | industry_benchmark | platform_telemetry | official_specification,Category of research source
+studies.csv,engines_covered,string,free text,AI search engines or surfaces evaluated
+studies.csv,primary_metric,string,free text,Core metric measured or governed
+studies.csv,key_finding,string,max 300 characters,Concise quantitative or policy finding in maintainers' own words
+studies.csv,methodology_note,string,free text,How the study or specification was conducted
+studies.csv,sample_scope,string,free text,Dataset size or scope covered by the study
+studies.csv,citation_impact_direction,string,positive | negative | mixed | informational,"Direction of impact on clicks, citations, or brand visibility"
+studies.csv,actionable_takeaway,string,free text,Practical implication for AEO/GEO and brand teams
+studies.csv,source_name,string,free text,Name of referenced source
+studies.csv,source_url,string (URL),https URL,Direct HTTPS link to study or official specification
+studies.csv,last_checked,date (YYYY-MM-DD),ISO 8601 date,Date checked
+studies.csv,verification_status,string,verified | unverified,verified = exact primary URL/finding checked directly; unverified = synthesized from secondary coverage
+studies.csv,notes,string,free text,"Caveats, longitudinal updates, or v1.1 verification notes"
+signals.csv,signal_id,string,SIG-001 .. SIG-NNN,Unique identifier for one AI visibility / brand citation signal
+signals.csv,pillar,string,Crawl & Indexing | Structured Data & Entity | Content & Passage Structure | Off-Site Brand Authority | Measurement & Governance,Strategic AEO/GEO pillar
+signals.csv,signal_name,string,free text,"Actionable technical, content, or off-site signal"
+signals.csv,chatgpt_impact,string,high | medium | low | not_supported | unclear,Expected impact on ChatGPT Search citations
+signals.csv,google_aio_impact,string,high | medium | low | not_supported | unclear,Expected impact on Google AI Overviews & AI Mode citations
+signals.csv,perplexity_impact,string,high | medium | low | not_supported | unclear,Expected impact on Perplexity AI citations
+signals.csv,claude_impact,string,high | medium | low | not_supported | unclear,Expected impact on Claude Web Search citations
+signals.csv,evidence_basis,string,vendor_documented | empirical_study | industry_consensus | emerging_standard,Strength and source type of supporting evidence
+signals.csv,implementation_effort,string,low | medium | high,Typical engineering/editorial effort to implement
+signals.csv,explanation,string,max 300 characters,Why this signal influences AI visibility or brand citations
+signals.csv,source_name,string,free text,Supporting documentation or benchmark study
+signals.csv,source_url,string (URL),https URL,Direct HTTPS reference URL
+signals.csv,verification_status,string,verified | unverified,Verification status of supporting reference
+signals.csv,last_checked,date (YYYY-MM-DD),ISO 8601 date,Date checked
+signals.csv,notes,string,free text,Implementation nuances or caveats

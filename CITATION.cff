@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "AI Search Visibility & Brand Citation Database"
+abstract: "A four-table open dataset documenting 15 AI answer/search engines, 28 official AI search/fetcher/training crawler tokens, 18 published empirical brand citation benchmark studies and open web specifications, and 32 AEO/GEO visibility signals, with source links and verification status."
+authors:
+  - name: "EON8 Research Team"
+    affiliation: "Research and Development, EON8"
+version: "1.0"
+date-released: "2026-11-25"
+license: CC-BY-4.0
+publisher:
+  name: "EON8"
+url: "https://www.eon8.com/ai-search-visibility-brand-citation-database/"
+doi: "10.5281/zenodo.PENDING_CONCEPT_DOI"
+repository-code: "https://github.com/eon8-data/ai-search-visibility-brand-citation-database"
+keywords:
+  - ai search visibility
+  - brand citations
+  - generative engine optimization
+  - answer engine optimization
+  - ai crawlers
+  - robots.txt
+  - chatgpt search
+  - google ai overviews
+  - perplexity
+  - open data

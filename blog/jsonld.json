@@ -1,0 +1,185 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://www.eon8.com/ai-search-visibility-brand-citation-database/#article",
+    "headline": "AI Search Visibility & Brand Citation Database: 15 Engines, 28 Crawlers & 18 Studies Compared (2026 Dataset)",
+    "description": "Free open dataset comparing 15 AI answer engines, 28 AI search vs. training crawler tokens, 18 published brand citation studies, and 32 AEO/GEO signals under CC BY 4.0.",
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-11-25",
+    "inLanguage": "en-US",
+    "author": {
+      "@type": "Organization",
+      "name": "EON8 Research Team",
+      "description": "Research and Development team at EON8",
+      "url": "https://www.eon8.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "EON8",
+      "url": "https://www.eon8.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.eon8.com/wp-content/uploads/2021/03/eon_logo-1.png",
+        "width": 272,
+        "height": 53
+      }
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://www.eon8.com/ai-search-visibility-brand-citation-database/"
+    },
+    "articleSection": [
+      "AI Visibility",
+      "AEO & GEO"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "@id": "https://www.eon8.com/ai-search-visibility-brand-citation-database/#dataset",
+    "name": "AI Search Visibility & Brand Citation Database",
+    "alternateName": "Open database of AI search engines, AI crawlers, brand citation benchmark studies & AEO/GEO signals",
+    "description": "A four-table open dataset (93 records / 1,549 structured data points) documenting 15 AI answer engines (engines.csv), 28 official AI search/fetcher/training crawler tokens (crawlers.csv), 18 published empirical citation studies and open web standards (studies.csv), and 32 AEO/GEO visibility signals (signals.csv). Maintained by EON8 Research Team (Research and Development, EON8) under CC BY 4.0.",
+    "url": "https://www.eon8.com/ai-search-visibility-brand-citation-database/",
+    "identifier": "https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI",
+    "version": "1.0",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "isAccessibleForFree": true,
+    "keywords": [
+      "AI search visibility",
+      "brand citations",
+      "Generative Engine Optimization",
+      "Answer Engine Optimization",
+      "AI web crawlers",
+      "robots.txt",
+      "OAI-SearchBot",
+      "PerplexityBot",
+      "Google AI Overviews",
+      "Claude-SearchBot"
+    ],
+    "creator": {
+      "@type": "Organization",
+      "name": "EON8 Research Team",
+      "description": "Research and Development team at EON8",
+      "url": "https://www.eon8.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "EON8",
+      "url": "https://www.eon8.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.eon8.com/wp-content/uploads/2021/03/eon_logo-1.png"
+      }
+    },
+    "datePublished": "2026-11-25",
+    "dateModified": "2026-11-25",
+    "temporalCoverage": "2021-01-01/2026-11-25",
+    "spatialCoverage": {
+      "@type": "Place",
+      "name": "Global"
+    },
+    "variableMeasured": [
+      "search_bot_token",
+      "user_fetcher_token",
+      "training_opt_out_token",
+      "blocks_ai_citations_if_disallowed",
+      "controls_model_training",
+      "executes_javascript",
+      "citation_impact_direction",
+      "chatgpt_impact",
+      "google_aio_impact",
+      "perplexity_impact",
+      "claude_impact",
+      "verification_status"
+    ],
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://www.eon8.com/wp-content/uploads/2026/11/ai-search-engines-v1.0.csv",
+        "name": "engines.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://www.eon8.com/wp-content/uploads/2026/11/ai-crawlers-v1.0.csv",
+        "name": "crawlers.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://www.eon8.com/wp-content/uploads/2026/11/ai-citation-studies-v1.0.csv",
+        "name": "studies.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://www.eon8.com/wp-content/uploads/2026/11/ai-geo-signals-v1.0.csv",
+        "name": "signals.csv"
+      }
+    ],
+    "sameAs": [
+      "https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI",
+      "https://github.com/eon8-data/ai-search-visibility-brand-citation-database",
+      "https://huggingface.co/datasets/EON8-Data/ai-search-visibility-brand-citation-database",
+      "https://www.kaggle.com/datasets/eon8data/ai-search-visibility-brand-citation-database",
+      "https://huggingface.co/spaces/EON8-Data/ai-search-visibility-lookup"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does blocking GPTBot or ClaudeBot in robots.txt hurt ChatGPT or Claude search citations?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. OpenAI separates GPTBot (model training) from OAI-SearchBot (ChatGPT Search citations) and ChatGPT-User (live user fetches). Anthropic similarly separates ClaudeBot (training) from Claude-SearchBot and Claude-User. You can disallow training crawlers while allowing search and user-fetcher bots."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does blocking Google-Extended remove my website from Google AI Overviews?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Google documents that disallowing Google-Extended opts content out of Gemini model training and Gemini Apps / Vertex AI grounding without affecting inclusion or ranking in Google Search or Google AI Overviews."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need an /llms.txt file to get cited in Google AI Overviews or ChatGPT Search?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Google Search Central confirms no special AI markup or /llms.txt file is required for AI Overviews or AI Mode, and OpenAI has not made /llms.txt a ranking signal for ChatGPT Search. It remains an optional specification useful mainly for developer documentation and coding agents."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which third-party platforms are cited most often across AI search engines?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Empirical citation tracking across 2025-2026 shows distinct platform preferences: ChatGPT historically leans heavily on Wikipedia and authoritative publishers, Perplexity favors Reddit heavily (often 40%+ of top citations), and Google AI Overviews draws extensively from YouTube, Reddit, and organic top-10 pages."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I track ChatGPT Search brand citations in Google Analytics (GA4)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "OpenAI appends utm_source=chatgpt.com to outbound citation links in ChatGPT Search. Create a custom AI Search channel grouping in GA4 matching utm_source=chatgpt.com alongside Referer domains like perplexity.ai, claude.ai, and copilot.microsoft.com."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I reuse the AI Search Visibility & Brand Citation Database commercially?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. All four CSV tables are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), allowing commercial and non-commercial reuse provided you credit EON8 Research Team (EON8) and link to the dataset or DOI."
+        }
+      }
+    ]
+  }
+]

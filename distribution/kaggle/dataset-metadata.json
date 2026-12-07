@@ -1,0 +1,22 @@
+{
+  "title": "AI Search Visibility & Brand Citation Database",
+  "id": "eon8data/ai-search-visibility-brand-citation-database",
+  "subtitle": "Open database of AI answer engines, search vs. training crawlers, citation studies & AEO/GEO signals",
+  "description": "**Version 1.0 (2026-Q4) · License: CC BY 4.0 · DOI: [10.5281/zenodo.PENDING_CONCEPT_DOI](https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI)**\n\n> Independent research maintained by **EON8 Research Team** (Research and Development, [EON8](https://www.eon8.com/)). Not affiliated with OpenAI, Google, Anthropic, Perplexity, Microsoft, Meta, or Apple.\n\n## Dataset summary\n\nFour linked, primary-sourced CSV tables (**93 structured records / 1,549 data points**, 69/93 primary-verified) with zero fabricated citation scores:\n\n1. **`engines.csv` (15 rows, 21 columns):** Citation mechanics, underlying web index, crawler tokens, `utm_source`/Referer tracking, ads presence, local/product feeds, and `/llms.txt` support across ChatGPT Search, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude, Copilot, Meta AI, Apple Intelligence, Mistral Le Chat, Brave, DuckDuckGo, You.com, Kagi, and Grok.\n2. **`crawlers.csv` (28 rows, 16 columns):** Official `robots.txt` user-agent tokens distinguishing search indexing bots (`OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`, `Googlebot`, `Bingbot`), live user fetchers (`ChatGPT-User`, `Claude-User`), and model training controls (`GPTBot`, `ClaudeBot`, `Google-Extended`, `Applebot-Extended`, `Meta-ExternalAgent`, `CCBot`), with JS execution flags and official IP JSON endpoints.\n3. **`studies.csv` (18 rows, 17 columns):** Empirical benchmark studies and specifications (Princeton/Georgia Tech GEO KDD '24, Pew Research July 2025, Ahrefs, Semrush, Seer Interactive, BrightEdge, Profound, Cloudflare Radar, IETF RFC 9309, IndexNow, Schema.org, `llmstxt.org`).\n4. **`signals.csv` (32 rows, 15 columns):** Actionable AEO/GEO brand citation signals across 5 pillars rated for ChatGPT, Google AI Overviews, Perplexity, and Claude.\n5. **`codebook.csv` & `SOURCES.md`:** Full 69-column schema dictionary and complete sources directory.\n\n## Also available on\n\n- Canonical Guide: https://www.eon8.com/ai-search-visibility-brand-citation-database/\n- Interactive Lookup & Safe robots.txt Generator: https://huggingface.co/spaces/EON8-Data/ai-search-visibility-lookup\n- Zenodo (DOI): https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI\n- GitHub: https://github.com/eon8-data/ai-search-visibility-brand-citation-database\n- Hugging Face: https://huggingface.co/datasets/EON8-Data/ai-search-visibility-brand-citation-database\n\n## Citation\n\nEON8 Research Team (2026). *AI Search Visibility & Brand Citation Database* (Version 1.0) [Data set]. EON8. https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI\n\nMaintained by **EON8 Research Team** (Research and Development, [EON8](https://www.eon8.com/)) — [AI Visibility & ChatGPT Ads Agency](https://www.eon8.com/chatgpt-ads-agency/).",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "artificial intelligence",
+    "internet",
+    "marketing",
+    "business",
+    "search engines",
+    "nlp"
+  ],
+  "collaborators": [],
+  "data": []
+}

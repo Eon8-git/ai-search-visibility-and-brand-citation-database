@@ -1,0 +1,29 @@
+user_agent_token,vendor,crawler_role,blocks_ai_citations_if_disallowed,controls_model_training,recommended_geo_action
+OAI-SearchBot,OpenAI,search_indexing,Y,N,allow_for_visibility
+ChatGPT-User,OpenAI,user_triggered_fetcher,Y,N,allow_for_live_fetch
+GPTBot,OpenAI,model_training,N,Y,policy_choice_safe_to_block
+Claude-SearchBot,Anthropic,search_indexing,Y,N,allow_for_visibility
+Claude-User,Anthropic,user_triggered_fetcher,Y,N,allow_for_live_fetch
+ClaudeBot,Anthropic,model_training,N,Y,policy_choice_safe_to_block
+PerplexityBot,Perplexity,search_indexing,Y,N,allow_for_visibility
+Perplexity-User,Perplexity,user_triggered_fetcher,Y,N,allow_for_live_fetch
+Googlebot,Google,hybrid_search_and_ai,Y,N,allow_for_visibility
+Google-Extended,Google,training_control_token,partial,Y,evaluate_case_by_case
+GoogleOther,Google,model_training,N,unclear,policy_choice_safe_to_block
+Applebot,Apple,hybrid_search_and_ai,Y,N,allow_for_visibility
+Applebot-Extended,Apple,training_control_token,N,Y,policy_choice_safe_to_block
+Bingbot,Microsoft,hybrid_search_and_ai,Y,unclear,allow_for_visibility
+MicrosoftPreview,Microsoft,user_triggered_fetcher,N,N,allow_for_live_fetch
+Meta-ExternalAgent,Meta,model_training,N,Y,policy_choice_safe_to_block
+Meta-ExternalFetcher,Meta,user_triggered_fetcher,Y,N,allow_for_live_fetch
+meta-webindexer,Meta,search_indexing,Y,N,allow_for_visibility
+MistralAI-Index,Mistral AI,search_indexing,Y,N,allow_for_visibility
+MistralAI-User,Mistral AI,user_triggered_fetcher,Y,N,allow_for_live_fetch
+MistralAI-Training,Mistral AI,model_training,N,Y,policy_choice_safe_to_block
+Amazonbot,Amazon,hybrid_search_and_ai,partial,Y,evaluate_case_by_case
+Amzn-SearchBot,Amazon,search_indexing,Y,N,allow_for_visibility
+DuckAssistBot,DuckDuckGo,user_triggered_fetcher,Y,N,allow_for_live_fetch
+DuckDuckBot,DuckDuckGo,search_indexing,Y,N,allow_for_visibility
+YouBot,You.com,search_indexing,Y,N,allow_for_visibility
+CCBot,Common Crawl,model_training,N,Y,policy_choice_safe_to_block
+Bytespider,ByteDance,model_training,N,Y,policy_choice_safe_to_block

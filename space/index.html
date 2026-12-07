@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Search Visibility &amp; Brand Citation Database — Interactive Lookup | EON8</title>
+  <meta name="description" content="Explore 15 AI answer engines, 28 AI crawler tokens, 18 published brand citation studies, 32 AEO/GEO visibility signals, and generate a safe robots.txt. CC BY 4.0 by EON8 Research Team.">
+  <meta name="robots" content="index, follow">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Open Dataset v1.0 (2026-Q4) · CC BY 4.0 · EON8 Research Team (Research &amp; Development)</div>
+      <h1>AI Search Visibility &amp; Brand Citation Database</h1>
+      <p>Compare 15 AI search engines, audit 28 AI search vs. training crawlers, explore 18 published empirical citation studies and 32 AEO/GEO signals, and generate a citation-safe <code>robots.txt</code>.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="disclaimer" role="note">
+      <strong>Primary-sourced independent research.</strong> Maintained by <a href="https://www.eon8.com/ai-search-visibility-brand-citation-database/" target="_blank" rel="noopener">EON8 Research Team</a> (Research and Development, EON8). Zero fabricated citation scores — every row links to official vendor docs, published studies, or open standards.
+    </div>
+
+    <section class="stats" aria-label="Database summary">
+      <div class="stat-card"><span class="stat-num" id="st-eng">15</span><span class="stat-label">AI Search Engines</span></div>
+      <div class="stat-card"><span class="stat-num" id="st-bot">28</span><span class="stat-label">AI Crawler &amp; Opt-Out Tokens</span></div>
+      <div class="stat-card"><span class="stat-num" id="st-std">18</span><span class="stat-label">Benchmark Studies &amp; Specs</span></div>
+      <div class="stat-card"><span class="stat-num" id="st-sig">32</span><span class="stat-label">AEO / GEO Citation Signals</span></div>
+      <div class="stat-card"><span class="stat-num" id="st-ver">69/93</span><span class="stat-label">Primary-Verified Records</span></div>
+    </section>
+
+    <div class="tabs" role="tablist" aria-label="Database views">
+      <button class="tab active" role="tab" aria-selected="true" data-view="engines">AI Engines (15)</button>
+      <button class="tab" role="tab" aria-selected="false" data-view="crawlers">AI Crawlers (28)</button>
+      <button class="tab" role="tab" aria-selected="false" data-view="studies">Citation Studies (18)</button>
+      <button class="tab" role="tab" aria-selected="false" data-view="signals">GEO Signals (32)</button>
+      <button class="tab" role="tab" aria-selected="false" data-view="robots">Safe robots.txt Builder</button>
+    </div>
+
+    <section id="panel-engines" class="panel">
+      <div class="controls">
+        <input id="e-q" type="search" placeholder="Search engine, vendor, bot token, UTM tracking, or feed..." aria-label="Search engines">
+        <select id="e-cat" aria-label="Engine category"><option value="">All categories</option></select>
+        <select id="e-ads" aria-label="Ads presence"><option value="">All ad states</option></select>
+        <select id="e-ver" aria-label="Verification"><option value="">Verified &amp; unverified</option><option value="verified">Verified only</option><option value="unverified">Unverified only</option></select>
+      </div>
+      <div class="toolbar">
+        <div id="e-count" class="count">Loading engines...</div>
+        <button id="e-export" class="btn-export" type="button">Export filtered CSV</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Engine &amp; Vendor</th>
+              <th>Search / Fetcher / Training Tokens</th>
+              <th>Attribution &amp; Ads</th>
+              <th>Local &amp; Product Feeds</th>
+              <th>llms.txt</th>
+              <th>Check</th>
+            </tr>
+          </thead>
+          <tbody id="e-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="panel-crawlers" class="panel hidden">
+      <div class="controls">
+        <input id="b-q" type="search" placeholder="Search user-agent token, vendor, or summary..." aria-label="Search crawlers">
+        <select id="b-role" aria-label="Crawler role"><option value="">All crawler roles</option></select>
+        <select id="b-cite" aria-label="Blocks citations if disallowed"><option value="">All citation impacts</option></select>
+        <select id="b-act" aria-label="Recommended action"><option value="">All GEO actions</option></select>
+      </div>
+      <div class="toolbar">
+        <div id="b-count" class="count">Loading crawlers...</div>
+        <button id="b-export" class="btn-export" type="button">Export filtered CSV</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>User-Agent Token</th>
+              <th>Role</th>
+              <th>Hurts Citations?</th>
+              <th>Model Training?</th>
+              <th>JS Exec</th>
+              <th>Recommended Action &amp; Details</th>
+            </tr>
+          </thead>
+          <tbody id="b-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="panel-studies" class="panel hidden">
+      <div class="controls">
+        <input id="s-q" type="search" placeholder="Search study title, publisher, metric, or key finding..." aria-label="Search studies">
+        <select id="s-type" aria-label="Study type"><option value="">All study types</option></select>
+        <select id="s-dir" aria-label="Impact direction"><option value="">All impact directions</option></select>
+        <select id="s-ver" aria-label="Verification"><option value="">Verified &amp; unverified</option><option value="verified">Verified only</option><option value="unverified">Unverified only</option></select>
+      </div>
+      <div class="toolbar">
+        <div id="s-count" class="count">Loading studies...</div>
+        <button id="s-export" class="btn-export" type="button">Export filtered CSV</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Study &amp; Publisher</th>
+              <th>Type &amp; Engines</th>
+              <th>Key Finding &amp; Takeaway</th>
+              <th>Direction</th>
+              <th>Check</th>
+            </tr>
+          </thead>
+          <tbody id="s-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="panel-signals" class="panel hidden">
+      <div class="controls">
+        <input id="g-q" type="search" placeholder="Search signal, explanation, or source..." aria-label="Search signals">
+        <select id="g-pillar" aria-label="Pillar"><option value="">All 5 pillars</option></select>
+        <select id="g-ev" aria-label="Evidence basis"><option value="">All evidence types</option></select>
+        <select id="g-eff" aria-label="Implementation effort"><option value="">All effort levels</option></select>
+      </div>
+      <div class="toolbar">
+        <div id="g-count" class="count">Loading signals...</div>
+        <button id="g-export" class="btn-export" type="button">Export filtered CSV</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Signal &amp; Pillar</th>
+              <th>ChatGPT</th>
+              <th>Google AIO</th>
+              <th>Perplexity</th>
+              <th>Claude</th>
+              <th>Evidence &amp; Effort</th>
+            </tr>
+          </thead>
+          <tbody id="g-rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="panel-robots" class="panel hidden">
+      <div class="robots-box">
+        <h2>Citation-Safe <code>robots.txt</code> Generator</h2>
+        <p class="small">Generated dynamically from <code>crawlers.csv</code> (28 verified &amp; tracked AI tokens). Choose a governance posture to maximize AI search brand visibility without accidental blocks.</p>
+        <div class="preset-row">
+          <button type="button" class="btn-preset active" data-preset="allow_search_block_training">Allow AI Search Citations + Block Model Training (Recommended)</button>
+          <button type="button" class="btn-preset" data-preset="allow_all">Allow All AI Search &amp; Training Bots</button>
+          <button type="button" class="btn-preset" data-preset="strict_search_only">Strict Search Only (Also Block Google-Extended &amp; Amazonbot)</button>
+        </div>
+        <pre id="robots-output" class="robots-pre">Loading crawler definitions...</pre>
+        <div class="toolbar">
+          <span id="robots-status" class="count">Ready to copy into your site's /robots.txt</span>
+          <div>
+            <button id="robots-copy" class="btn-export" type="button">Copy robots.txt</button>
+            <button id="robots-download" class="btn-export" type="button">Download robots.txt</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p class="legend">
+      <strong>Source data (CC BY 4.0):</strong> <a href="https://huggingface.co/datasets/EON8-Data/ai-search-visibility-brand-citation-database" target="_blank" rel="noopener">Hugging Face Dataset</a> · <a href="https://github.com/eon8-data/ai-search-visibility-brand-citation-database" target="_blank" rel="noopener">GitHub Repository</a> · <a href="https://www.kaggle.com/datasets/eon8data/ai-search-visibility-brand-citation-database" target="_blank" rel="noopener">Kaggle</a>
+    </p>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        Dataset: <a href="https://doi.org/10.5281/zenodo.PENDING_CONCEPT_DOI" target="_blank" rel="noopener">AI Search Visibility &amp; Brand Citation Database (DOI 10.5281/zenodo.PENDING_CONCEPT_DOI)</a>
+      </div>
+      <div>
+        Maintained by <a href="https://www.eon8.com/ai-search-visibility-brand-citation-database/" target="_blank" rel="noopener">EON8 Research Team (Research &amp; Development, EON8)</a> · <a href="https://www.eon8.com/chatgpt-ads-agency/" target="_blank" rel="noopener">AI Visibility &amp; ChatGPT Ads Agency</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

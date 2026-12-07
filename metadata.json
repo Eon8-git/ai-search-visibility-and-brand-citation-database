@@ -1,0 +1,122 @@
+{
+  "titles": [
+    {
+      "title": "AI Search Visibility & Brand Citation Database"
+    },
+    {
+      "title": "Open reference dataset of AI answer engines, search vs. training crawler tokens, published citation benchmark studies, and AEO/GEO visibility signals",
+      "titleType": "Subtitle"
+    }
+  ],
+  "creators": [
+    {
+      "name": "EON8 Research Team",
+      "nameType": "Organizational",
+      "affiliation": [
+        {
+          "name": "Research and Development, EON8"
+        }
+      ]
+    }
+  ],
+  "publisher": "EON8",
+  "publicationYear": "2026",
+  "version": "1.0",
+  "dates": [
+    {
+      "date": "2026-11-25",
+      "dateType": "Issued"
+    },
+    {
+      "date": "2026-11-25",
+      "dateType": "Updated"
+    }
+  ],
+  "types": {
+    "resourceTypeGeneral": "Dataset",
+    "resourceType": "AI search visibility and crawler reference dataset"
+  },
+  "language": "en",
+  "formats": [
+    "text/csv"
+  ],
+  "rightsList": [
+    {
+      "rights": "Creative Commons Attribution 4.0 International",
+      "rightsIdentifier": "CC-BY-4.0",
+      "rightsUri": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "subjects": [
+    {
+      "subject": "AI search visibility"
+    },
+    {
+      "subject": "brand citations"
+    },
+    {
+      "subject": "Generative Engine Optimization (GEO)"
+    },
+    {
+      "subject": "Answer Engine Optimization (AEO)"
+    },
+    {
+      "subject": "AI web crawlers"
+    },
+    {
+      "subject": "robots.txt"
+    },
+    {
+      "subject": "ChatGPT Search"
+    },
+    {
+      "subject": "Google AI Overviews"
+    },
+    {
+      "subject": "Perplexity AI"
+    }
+  ],
+  "descriptions": [
+    {
+      "descriptionType": "Abstract",
+      "description": "A four-table open dataset (93 records / 1,549 structured data points) documenting 15 AI search and answer engines (engines.csv), 28 official AI search indexing, user-triggered fetcher, and model training crawler tokens (crawlers.csv), 18 published empirical benchmark studies and open web standards (studies.csv), and 32 actionable AEO/GEO brand citation signals (signals.csv). Maintained by EON8 Research Team (Research and Development, EON8) under CC BY 4.0."
+    },
+    {
+      "descriptionType": "Methods",
+      "description": "Compiled exclusively from official AI vendor documentation, published IP JSON ranges, open web specifications (IETF RFC 9309, Schema.org, IndexNow, llmstxt.org), and published academic and industry benchmark studies. Rows confirmed directly from primary official URLs are marked verified (69 of 93 rows, 74.2%); rows synthesized from secondary analyses or registries are kept, transparently marked unverified, and explained in notes. Automated validation verifies schema headers, enumerations, HTTPS URLs, ISO dates, summary limits, and mirror parity."
+    }
+  ],
+  "geoLocations": [
+    {
+      "geoLocationPlace": "Global"
+    }
+  ],
+  "relatedIdentifiers": [
+    {
+      "relatedIdentifier": "https://www.eon8.com/ai-search-visibility-brand-citation-database/",
+      "relatedIdentifierType": "URL",
+      "relationType": "IsDocumentedBy"
+    },
+    {
+      "relatedIdentifier": "https://github.com/eon8-data/ai-search-visibility-brand-citation-database",
+      "relatedIdentifierType": "URL",
+      "relationType": "IsSupplementedBy"
+    },
+    {
+      "relatedIdentifier": "https://huggingface.co/datasets/EON8-Data/ai-search-visibility-brand-citation-database",
+      "relatedIdentifierType": "URL",
+      "relationType": "IsIdenticalTo"
+    },
+    {
+      "relatedIdentifier": "https://www.kaggle.com/datasets/eon8data/ai-search-visibility-brand-citation-database",
+      "relatedIdentifierType": "URL",
+      "relationType": "IsIdenticalTo"
+    }
+  ],
+  "identifiers": [
+    {
+      "identifier": "10.5281/zenodo.PENDING_CONCEPT_DOI",
+      "identifierType": "DOI"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "title": "AI Search Visibility & Brand Citation Database",
+    "upload_type": "dataset",
+    "publication_date": "2026-11-25",
+    "version": "1.0",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "creators": [
+      {
+        "name": "EON8 Research Team",
+        "affiliation": "Research and Development, EON8"
+      }
+    ],
+    "description": "<p>An open-access, four-table reference database documenting how major AI answer and search engines crawl websites, attribute brand citations, separate search indexing from model training, and perform in published empirical visibility studies.</p><p><strong>Tables included (v1.0, 2026-Q4 — 93 records / 1,549 structured data points, 74.2% primary-verified):</strong></p><ul><li><code>engines.csv</code> (15 rows, 21 columns): Citation format, search index basis, crawler tokens, UTM/Referer attribution, sponsored ad presence, local/product feeds, and <code>/llms.txt</code> status across ChatGPT Search, Google AI Overviews, Google AI Mode, Gemini, Perplexity, Claude, Microsoft Copilot, Meta AI, Apple Intelligence, Mistral Le Chat, Brave, DuckDuckGo, You.com, Kagi, and Grok.</li><li><code>crawlers.csv</code> (28 rows, 16 columns): Official <code>robots.txt</code> tokens classifying search-indexing bots, live user-triggered fetchers, and model-training crawlers/control tokens, with JS execution flags, published IP JSON endpoints, and practical AEO/GEO governance actions.</li><li><code>studies.csv</code> (18 rows, 17 columns): Empirical benchmark studies (Princeton/Georgia Tech GEO KDD '24, Pew Research July 2025, Ahrefs, Semrush, Seer Interactive, BrightEdge, Profound, Cloudflare Radar) and official specifications (Google Search Central, OpenAI Product Discovery, IETF RFC 9309, Schema.org, IndexNow, <code>llmstxt.org</code>).</li><li><code>signals.csv</code> (32 rows, 15 columns): Actionable AEO/GEO visibility and brand citation signals across five pillars rated across ChatGPT, Google AI Overviews, Perplexity, and Claude.</li></ul><p><strong>Files:</strong> <code>engines.csv</code>, <code>crawlers.csv</code>, <code>studies.csv</code>, <code>signals.csv</code>, <code>codebook.csv</code>, <code>SOURCES.md</code>, <code>README.md</code>, <code>CHANGELOG.md</code>, <code>CITATION.cff</code>, <code>metadata.json</code>, and <code>scripts/validate.py</code>.</p><p>Maintained by EON8 Research Team (Research and Development, EON8): <a href=\"https://www.eon8.com/ai-search-visibility-brand-citation-database/\">https://www.eon8.com/ai-search-visibility-brand-citation-database/</a>. Background on multi-platform AI visibility and ChatGPT Ads: <a href=\"https://www.eon8.com/chatgpt-ads-agency/\">EON8 AI Visibility &amp; ChatGPT Ads Agency</a>.</p>",
+    "keywords": [
+      "AI search visibility",
+      "brand citations",
+      "Generative Engine Optimization",
+      "Answer Engine Optimization",
+      "AI web crawlers",
+      "robots.txt",
+      "ChatGPT Search",
+      "Google AI Overviews",
+      "Perplexity AI",
+      "open dataset"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://www.eon8.com/ai-search-visibility-brand-citation-database/",
+        "relation": "isDocumentedBy",
+        "resource_type": "publication",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/eon8-data/ai-search-visibility-brand-citation-database",
+        "relation": "isSupplementedBy",
+        "resource_type": "dataset",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://huggingface.co/datasets/EON8-Data/ai-search-visibility-brand-citation-database",
+        "relation": "isIdenticalTo",
+        "resource_type": "dataset",
+        "scheme": "url"
+      }
+    ]
+  }
+}
